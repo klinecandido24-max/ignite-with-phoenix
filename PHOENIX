@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoenix MMATC | Martial Arts Training Center</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        phoenix: {
+                            500: '#e8491d',
+                            600: '#d1401a',
+                            700: '#ba3717'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-100 font-sans">
+    <custom-navbar></custom-navbar>
+    
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-r from-phoenix-700 to-phoenix-500 text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">Phoenix Mixed Martial Arts Training Center</h1>
+                <p class="text-xl mb-8">Developing disciplined athletes, empowering youth, and strengthening sports culture in Odiongan</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#programs" class="bg-white text-phoenix-600 hover:bg-gray-100 px-6 py-3 rounded-full font-semibold transition duration-300">Our Programs</a>
+                    <a href="#pricing" class="bg-transparent border-2 border-white hover:bg-white hover:text-phoenix-600 px-6 py-3 rounded-full font-semibold transition duration-300">Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <img src="https://scontent.fmnl13-4.fna.fbcdn.net/v/t39.30808-6/525914988_122148523610619434_7708912741198108923_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=cszPALAK-40Q7kNvwEs1mMH&_nc_oc=Adm1WRE5DKwOPJb_vBAClypYyOgC4DP0Atva7rWxO0VdOkVKIRFf4X0qaQq3J0fNCxY&_nc_zt=23&_nc_ht=scontent.fmnl13-4.fna&_nc_gid=LiBI1PxTWeCIk9iOtQXbsQ&oh=00_AfjKY1Sjh9bdFX43GUvJ3EoyliU6JrqXunsiGn0zo4suUQ&oe=691F2F5D" alt="Martial Arts Training" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">Our Mission</h2>
+                    <p class="text-gray-600 mb-6">Located at 115 General Luna Street, Dapawan, Odiongan, Romblon, Phoenix MMATC is dedicated to developing disciplined and skilled athletes while promoting youth empowerment and strengthening the sports culture in our community.</p>
+                    <p class="text-gray-600 mb-6">We offer comprehensive training in various martial arts disciplines including boxing, MMA fundamentals, fitness programs, and community sports development initiatives.</p>
+                    <div class="bg-phoenix-50 border-l-4 border-phoenix-500 p-4 mb-6">
+                        <p class="text-gray-700 italic">"Through discipline comes strength, through strength comes character, through character comes champions."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Our Programs</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Comprehensive martial arts training for all skill levels and ages</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Program Cards -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:scale-105">
+                    <div class="h-48 bg-phoenix-500 flex items-center justify-center">
+                        <i data-feather="box" class="text-white w-16 h-16"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Boxing</h3>
+                        <p class="text-gray-600 mb-4">Sharpen your power, speed, and footwork with our boxing program—built to level up beginners and competitors through disciplined, high-intensity training.</p>
+                        <a href="#pricing" class="text-phoenix-500 font-semibold hover:underline">View Pricing</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:scale-105">
+                    <div class="h-48 bg-phoenix-600 flex items-center justify-center">
+                        <i data-feather="shield" class="text-white w-16 h-16"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Muay Thai</h3>
+                        <p class="text-gray-600 mb-4">Learn authentic Muay Thai using the art of eight limbs—developing striking precision, clinch control, and full-body conditioning for real-world performance.</p>
+                        <a href="#pricing" class="text-phoenix-500 font-semibold hover:underline">View Pricing</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:scale-105">
+                    <div class="h-48 bg-phoenix-700 flex items-center justify-center">
+                        <i data-feather="activity" class="text-white w-16 h-16"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Kick Boxing</h3>
+                        <p class="text-gray-600 mb-4">Boost your fitness and striking skills with our kickboxing sessions that blend powerful kicks, punches, and cardio for a fast, dynamic workout.</p>
+                        <a href="#pricing" class="text-phoenix-500 font-semibold hover:underline">View Pricing</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phoenix Boxing Series -->
+    <section class="py-16 bg-phoenix-500 text-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-4">Phoenix Boxing Series: Rise of Champions</h2>
+                    <p class="mb-6">Our year-long tournament featuring qualifier and knockout rounds, showcasing the best boxing talent in Odiongan.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i data-feather="award" class="mr-3 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">Community Collaboration</h4>
+                                <p>In partnership with the Municipality of Odiongan under Mayor Hon. Roger Q. Fodra Jr. and Barangay Dapawan under Hon. Anna Lee.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="users" class="mr-3 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">Gym Partnership</h4>
+                                <p>Collaborating with Olympus Fitness Gym owned by Jesse F. Cayabyab.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-8">
+                    <img src="https://scontent.fmnl13-4.fna.fbcdn.net/v/t39.30808-6/539709732_122152058882619434_2118281881193082618_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LH78Wkn5T60Q7kNvwHWVhuJ&_nc_oc=AdmAg0bdKQs1YNr2FKhKzLBKoE0u_XsFtOjbTnfwDk4NZksjgepEJQYLgKLbAuCXTf0&_nc_zt=23&_nc_ht=scontent.fmnl13-4.fna&_nc_gid=22EN7CkDknmpzVQ9oJ1_Zw&oh=00_Afg-xyw-Px6VoB6dbEWnpnK7gGkaqh6HyTjHDaBPDjxP9g&oe=691F28B3" alt="Boxing Tournament" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Membership & Pricing</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Affordable options for all training needs</p>
+            </div>
+
+            <div class="mb-16">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-6 text-center">Lifetime Membership</h3>
+                <div class="max-w-md mx-auto bg-gray-50 rounded-lg p-6 shadow-sm">
+                    <div class="text-center">
+                        <span class="text-4xl font-bold text-phoenix-500">₱1,000</span>
+                        <p class="text-gray-600 mt-2">One-time payment for lifetime access to member pricing</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-16">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-6 text-center">Personal Training Services</h3>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white rounded-lg overflow-hidden">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="py-3 px-4 text-left text-gray-700 font-semibold">Service</th>
+                                <th class="py-3 px-4 text-left text-gray-700 font-semibold">Members</th>
+                                <th class="py-3 px-4 text-left text-gray-700 font-semibold">Non-Members</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="py-3 px-4">Gym Use (Whole Day)</td>
+                                <td class="py-3 px-4">₱100</td>
+                                <td class="py-3 px-4">₱100</td>
+                            </tr>
+                            <tr class="bg-gray-50">
+                                <td class="py-3 px-4">Boxing</td>
+                                <td class="py-3 px-4">₱100</td>
+                                <td class="py-3 px-4">₱150</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4">Muay Thai</td>
+                                <td class="py-3 px-4">₱150</td>
+                                <td class="py-3 px-4">₱200</td>
+                            </tr>
+                            <!-- Additional rows for other services -->
+                            <tr class="bg-gray-50">
+                                <td class="py-3 px-4">Sparring Sessions</td>
+                                <td class="py-3 px-4">₱75</td>
+                                <td class="py-3 px-4">₱100</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="text-center mt-4">
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-6 text-center">Monthly Membership Packages</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Package Cards -->
+                    <div class="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300">
+                        <div class="bg-phoenix-500 text-white py-4 px-6">
+                            <h4 class="font-bold text-lg">Boxing Pack</h4>
+                            <p class="text-sm">12 sessions/month</p>
+                        </div>
+                        <div class="p-6">
+                            <div class="mb-4">
+                                <span class="text-3xl font-bold text-gray-800">₱1,000</span>
+                                <span class="text-gray-600">/month</span>
+                            </div>
+                            <ul class="space-y-2">
+                                <li class="flex items-center">
+                                    <i data-feather="check" class="text-green-500 mr-2 w-4 h-4"></i>
+                                    <span>12 boxing sessions</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i data-feather="check" class="text-green-500 mr-2 w-4 h-4"></i>
+                                    <span>Basic to advanced technique training</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300">
+                        <div class="bg-phoenix-500 text-white py-4 px-6">
+                            <h4 class="font-bold text-lg">Muay Thai</h4>
+                            <p class="text-sm">12 sessions/month</p>
+                        </div>
+                        <div class="p-6">
+                            <div class="mb-4">
+                                <span class="text-3xl font-bold text-gray-800">₱1,500</span>
+                                <span class="text-gray-600">/month</span>
+                            </div>
+                            <ul class="space-y-2">
+                                <li class="flex items-center">
+                                    <i data-feather="check" class="text-green-500 mr-2 w-4 h-4"></i>
+                                    <span>12 boxing sessions</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i data-feather="check" class="text-green-500 mr-2 w-4 h-4"></i>
+                                    <span>Basic to advanced technique training</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300">
+                        <div class="bg-phoenix-600 text-white py-4 px-6">
+                            <h4 class="font-bold text-lg">Kick Boxing</h4>
+                            <p class="text-sm">12 boxing sessions</p>
+                        </div>
+                        <div class="p-6">
+                            <div class="mb-4">
+                                <span class="text-3xl font-bold text-gray-800">₱1,500</span>
+                                <span class="text-gray-600">/month</span>
+                            </div>
+                            <ul class="space-y-2">
+                                <li class="flex items-center">
+                                    <i data-feather="check" class="text-green-500 mr-2 w-4 h-4"></i>
+                                    <span>12 boxing sessions</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i data-feather="check" class="text-green-500 mr-2 w-4 h-4"></i>
+                                    <span>Basic to advanced technique training</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/2 bg-phoenix-500 text-white p-8">
+                            <h2 class="text-2xl font-bold mb-6">Contact Us</h2>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <i data-feather="map-pin" class="mr-3 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-semibold">Location</h4>
+                                        <p>115 General Luna Street, Dapawan, Odiongan, Romblon</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i data-feather="phone" class="mr-3 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-semibold">Phone</h4>
+                                        <p>+63 970 237 0245</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i data-feather="mail" class="mr-3 mt-1"></i>
+                                    <div>
+                                        <h4 class="font-semibold">Email</h4>
+                                        <p>phoenixmmatc@gmail.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
